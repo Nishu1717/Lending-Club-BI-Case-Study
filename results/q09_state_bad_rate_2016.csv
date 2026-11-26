@@ -1,0 +1,46 @@
+addr_state,state_name,census_region,loans_2016,bad18_2016_pct,rank_worst
+AR,Arkansas,South,3335,12.92,1
+OK,Oklahoma,South,4061,12.9,2
+NV,Nevada,West,6164,12.9,3
+AL,Alabama,South,5329,12.84,4
+LA,Louisiana,South,4985,12.7,5
+NE,Nebraska,Midwest,2116,12.24,6
+HI,Hawaii,West,2019,11.99,7
+CA,California,West,57888,11.75,8
+AK,Alaska,West,1006,11.63,9
+NY,New York,Northeast,35505,11.62,10
+FL,Florida,South,31727,11.57,11
+MS,Mississippi,South,2867,11.55,12
+NM,New Mexico,West,2286,11.5,13
+NC,North Carolina,South,12279,11.48,14
+OH,Ohio,Midwest,14999,11.31,15
+KY,Kentucky,South,4225,11.22,16
+MD,Maryland,South,10071,11.15,17
+MN,Minnesota,Midwest,7699,11.13,18
+AZ,Arizona,West,10462,11.11,19
+IN,Indiana,Midwest,7658,11.06,20
+TX,Texas,South,37036,10.96,21
+PA,Pennsylvania,Northeast,14502,10.89,22
+NJ,New Jersey,Northeast,15891,10.84,23
+ID,Idaho,West,1225,10.78,24
+MI,Michigan,Midwest,11604,10.7,25
+ND,North Dakota,Midwest,1051,10.66,26
+VA,Virginia,South,11687,10.64,27
+TN,Tennessee,South,7272,10.48,28
+MO,Missouri,Midwest,6951,10.39,29
+UT,Utah,West,2796,10.37,30
+MA,Massachusetts,Northeast,9830,10.21,31
+IL,Illinois,Midwest,17715,9.42,32
+GA,Georgia,South,14459,9.36,33
+DE,Delaware,South,1252,9.35,34
+RI,Rhode Island,Northeast,1881,9.2,35
+CO,Colorado,West,8798,9.0,36
+WA,Washington,West,8301,8.91,37
+MT,Montana,West,1172,8.62,38
+SC,South Carolina,South,5492,8.3,39
+KS,Kansas,Midwest,3567,8.16,40
+WI,Wisconsin,Midwest,5791,7.79,41
+OR,Oregon,West,4669,7.65,42
+CT,Connecticut,Northeast,6794,7.64,43
+NH,New Hampshire,Northeast,2097,6.68,44
+ME,Maine,Northeast,1409,5.32,45

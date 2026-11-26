@@ -1,0 +1,6 @@
+data/raw/
+*.duckdb
+*.duckdb.wal
+_to_delete/
+.DS_Store
+__pycache__/

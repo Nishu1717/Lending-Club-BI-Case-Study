@@ -1,0 +1,28 @@
+grade,term_months,purpose_group,loans,pct_of_2016_loans,bad18_pct,excess_bad_loans_vs_avg,rank_excess
+D,36,Debt consolidation,21776,5.2,19.89,1979.0,1
+E,60,Debt consolidation,11111,2.6,21.83,1225.0,2
+F,60,Debt consolidation,5001,1.2,31.63,1042.0,3
+C,36,Debt consolidation,53596,12.7,12.62,973.0,4
+E,36,Debt consolidation,5806,1.4,26.21,895.0,5
+D,60,Debt consolidation,15292,3.6,15.99,793.0,6
+D,36,Other purposes,10413,2.5,16.56,599.0,7
+E,36,Other purposes,3174,0.8,24.04,420.0,8
+D,36,Credit card refinancing,4518,1.1,19.46,391.0,9
+C,36,Credit card refinancing,15126,3.6,12.92,321.0,10
+E,60,Other purposes,2728,0.6,22.47,318.0,11
+E,60,Credit card refinancing,2036,0.5,22.45,237.0,12
+D,60,Credit card refinancing,3732,0.9,16.56,215.0,13
+C,36,Other purposes,23595,5.6,11.68,205.0,14
+D,60,Other purposes,3447,0.8,15.17,151.0,15
+C,60,Other purposes,5751,1.4,9.7,-63.0,16
+C,60,Credit card refinancing,8967,2.1,9.99,-73.0,17
+B,60,Other purposes,3072,0.7,4.88,-182.0,18
+C,60,Debt consolidation,25143,5.9,9.5,-328.0,19
+B,60,Credit card refinancing,5718,1.4,5.07,-328.0,20
+B,60,Debt consolidation,10939,2.6,4.98,-637.0,21
+B,36,Other purposes,23835,5.6,7.13,-875.0,22
+A,36,Other purposes,14191,3.4,3.26,-1070.0,23
+B,36,Credit card refinancing,28039,6.6,6.78,-1128.0,24
+A,36,Credit card refinancing,20335,4.8,2.86,-1615.0,25
+B,36,Debt consolidation,62909,14.9,7.18,-2279.0,26
+A,36,Debt consolidation,32336,7.7,2.97,-2534.0,27

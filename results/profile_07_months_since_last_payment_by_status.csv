@@ -1,0 +1,27 @@
+loan_status,months_since_last_payment,loans
+Charged Off,0,504
+Charged Off,1,816
+Charged Off,2,1256
+Charged Off,3,1405
+Charged Off,4,2933
+Charged Off,5,7184
+Charged Off,6,6301
+Charged Off,7,7385
+Charged Off,8,6921
+Charged Off,9,6780
+Default,0,34
+Default,4,4
+Default,5,2
+In Grace Period,0,3830
+In Grace Period,1,4605
+In Grace Period,3,1
+Late (16-30 days),0,832
+Late (16-30 days),1,3495
+Late (16-30 days),2,22
+Late (31-120 days),0,3137
+Late (31-120 days),1,2038
+Late (31-120 days),2,7109
+Late (31-120 days),3,5125
+Late (31-120 days),4,3938
+Late (31-120 days),5,17
+Late (31-120 days),8,1

@@ -1,0 +1,2 @@
+raw_rows,stg_rows,fact_rows,fact_distinct_ids,unmapped_status,unmatched_state,unmatched_fico,unknown_income,unknown_dti,nonpositive_funded,funded_billion
+2260701,2260668,2260668,2260668,0,0,0,4,1848,0,34.004

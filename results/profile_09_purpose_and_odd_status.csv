@@ -1,0 +1,24 @@
+col,val,n
+home_ownership,MORTGAGE,1111450
+home_ownership,RENT,894929
+home_ownership,OWN,253057
+home_ownership,ANY,996
+home_ownership,OTHER,182
+home_ownership,NONE,54
+purpose,debt_consolidation,1277877
+purpose,credit_card,516971
+purpose,home_improvement,150457
+purpose,other,139440
+purpose,major_purchase,50445
+purpose,medical,27488
+purpose,small_business,24689
+purpose,car,24013
+purpose,vacation,15525
+purpose,moving,15403
+purpose,house,14136
+purpose,wedding,2355
+purpose,renewable_energy,1445
+purpose,educational,424
+states,51,2260668
+status,Does not meet the credit policy. Status:Fully Paid,1988
+status,Does not meet the credit policy. Status:Charged Off,761
