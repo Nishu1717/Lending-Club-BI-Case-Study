@@ -1,6 +1,6 @@
 # Lending Club: Why Defaults Rose, and What to Change
 
-**Author**: Nisarg Patel
+**Author**: Nisarg Patel  
 **Date**: 26th November 2026
 
 🔗 **[Live dashboard on Tableau Public](https://public.tableau.com/app/profile/nisarg.patel5494/viz/LendingClubPortfolioPerformance/1_PortfolioOverview)** · 📑 **[Recommendation deck (PDF)](deck/Lending_Club_Recommendation_Deck.pdf)** · 🗂️ **[SQL scripts](sql/)**
