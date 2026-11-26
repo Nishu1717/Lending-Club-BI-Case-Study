@@ -1,0 +1,4 @@
+duckdb>=1.1
+pandas>=2.0
+tableauhyperapi>=0.0.20000
+matplotlib>=3.7

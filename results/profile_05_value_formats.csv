@@ -1,0 +1,25 @@
+col,val,n
+application_type,Individual,2139958
+application_type,Joint App,120710
+emp_length,10+ years,748005
+emp_length,2 years,203677
+emp_length,< 1 year,189988
+emp_length,3 years,180753
+emp_length,1 year,148403
+emp_length,,146907
+emp_length,5 years,139698
+emp_length,4 years,136605
+emp_length,6 years,102628
+emp_length,7 years,92695
+emp_length,8 years,91914
+emp_length,9 years,79395
+grade,B,663557
+grade,C,650053
+grade,A,433027
+grade,D,324424
+grade,E,135639
+grade,F,41800
+grade,G,12168
+int_rate_sample,10.0 .. 9.99,2260668
+term, 36 months,1609754
+term, 60 months,650914

@@ -1,0 +1,5 @@
+lens,group_,loans,pct_of_loans,funded_musd,bad_pct,bad18_pct,net_loss_musd,interest_musd,net_return_musd,net_return_pct_of_funded
+A_matured (full life),kept,602785,98.32,7833.9,14.37,7.97,591.05,1349.28,758.23,9.68
+A_matured (full life),declined by rule,10313,1.68,143.9,34.37,20.96,31.62,46.84,15.23,10.58
+B_2016 vintage (to Mar-2019),kept,422978,97.38,6203.9,15.06,10.28,630.44,1097.93,467.49,7.54
+B_2016 vintage (to Mar-2019),declined by rule,11358,2.62,195.5,39.82,30.27,58.06,61.4,3.34,1.71

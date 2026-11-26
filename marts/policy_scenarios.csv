@@ -1,0 +1,17 @@
+Lens,Rule,Pct Loans Declined,Losses Avoided $M,Interest Forgone $M,Net Impact $M,Bad Rate Kept %,Bad Rate All %
+Matured loans (full life),Decline DTI 30%+ (grades C-G),4.82,47.68,77.14,-29.46,14.19,14.7
+Matured loans (full life),Decline DTI 30%+ (all grades),7.33,57.8,103.5,-45.71,14.25,14.7
+Matured loans (full life),Decline FICO <680 (grades D-G),11.07,133.01,219.61,-86.6,13.23,14.7
+Matured loans (full life),No 60-month loans (grades E-G),2.57,70.7,137.95,-67.25,14.22,14.7
+Matured loans (full life),Stop grades F-G,1.87,44.74,75.08,-30.35,14.32,14.7
+Matured loans (full life),Decline DTI 35%+ (all grades),1.63,12.65,19.94,-7.3,14.57,14.7
+Matured loans (full life),DTI 30%+ (C-G) or FICO <680 (D-G),14.71,165.86,276.65,-110.79,12.82,14.7
+2016 vintage (to Mar-2019),Decline DTI 30%+ (grades C-G),8.38,97.75,134.22,-36.47,14.79,15.71
+2016 vintage (to Mar-2019),Decline DTI 30%+ (all grades),11.14,107.29,156.01,-48.72,14.9,15.71
+2016 vintage (to Mar-2019),Decline FICO <680 (grades D-G),10.87,167.33,205.93,-38.59,13.91,15.71
+2016 vintage (to Mar-2019),No 60-month loans (grades E-G),5.72,142.61,172.5,-29.89,14.55,15.71
+2016 vintage (to Mar-2019),Stop grades F-G,2.74,73.83,74.76,-0.93,14.99,15.71
+2016 vintage (to Mar-2019),Decline DTI 35%+ (all grades),2.98,30.11,45.86,-15.75,15.45,15.71
+2016 vintage (to Mar-2019),DTI 30%+ (C-G) or FICO <680 (D-G),17.17,231.61,301.69,-70.08,13.23,15.71
+Matured loans (full life),RECOMMENDED: Decline E-G if FICO <680 and DTI 20%+,1.68,31.62,46.84,-15.23,,
+2016 vintage (to Mar-2019),RECOMMENDED: Decline E-G if FICO <680 and DTI 20%+,2.62,58.06,61.4,-3.34,,
