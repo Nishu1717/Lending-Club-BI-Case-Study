@@ -1,6 +1,6 @@
 data/raw/
 *.duckdb
 *.duckdb.wal
-_to_delete/
+.ipynb_checkpoints/
 .DS_Store
 __pycache__/

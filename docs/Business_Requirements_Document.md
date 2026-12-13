@@ -51,8 +51,8 @@ Five pages: Portfolio Overview, Credit Risk by Segment, Vintage Curves, Geograph
 Five slides: problem, key findings, drivers, business impact in dollars, recommendations with a fair-lending note.
 
 ## 5. Non-Functional Requirements
-- **Accuracy:** every published number comes from a saved query result in `results/`. No estimates without a stated method.
-- **Reproducibility:** the full pipeline rebuilds from the raw file with one command (`run_all.sh`, about 30 seconds).
+- **Accuracy:** every published number comes from a query output in the analysis notebook. No estimates without a stated method.
+- **Reproducibility:** the notebook rebuilds everything from the raw file when run top to bottom (about 2 minutes).
 - **Fairness:** recommended rules may use only credit attributes (grade, FICO, DTI). Geography is shown for monitoring only.
 - **Portability:** runs on a Mac with no database server (DuckDB). The dashboard is published publicly on Tableau Public.
 

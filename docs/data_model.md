@@ -4,7 +4,7 @@ Source: Kaggle "Lending Club" (wordsforthewise), file `accepted_2007_to_2018Q4.c
 (2,260,701 rows x 151 columns). 33 blank summary rows are dropped, leaving
 **2,260,668 loans** issued Jun-2007 to Dec-2018 ($34.0B funded). 48 of the 151 columns are used.
 
-Built by `sql/01_load_raw.sql` -> `sql/02_clean_model.sql` in DuckDB.
+Built in DuckDB in Phases 1–2 of `notebooks/Lending_Club_BI_Analysis.ipynb`.
 
 ```mermaid
 erDiagram
@@ -77,7 +77,7 @@ erDiagram
 * **Snapshot (as-of) month: 2019-03-01**, the latest `last_pymnt_d` in the file.
 * **Event-observation cutoff: 2018-10-01.** Loans 31-120 days late have last payments
   0-4 months before the snapshot, while charge-offs mostly appear 5+ months after
-  the last payment (`results/profile_07`). A loan that stopped paying after
+  the last payment (Phase 1, `profile_07` query). A loan that stopped paying after
   Oct-2018 may not have been charged off yet, so vintage curves only count
   stopped-payment events up to this cutoff.
 

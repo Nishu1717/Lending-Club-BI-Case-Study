@@ -15,8 +15,8 @@ At 1.6 GB it is not stored in this repository, but it is required to rebuild the
 ## Setup
 1. Download the dataset from Kaggle (website, or `kaggle datasets download -d wordsforthewise/lending-club`).
 2. Unzip it and place `accepted_2007_to_2018Q4.csv` in `data/raw/`.
-3. Run `./run_all.sh` from the repository root.
+3. Open `notebooks/Lending_Club_BI_Analysis.ipynb` and run all cells.
 
 ## What's committed instead
-- `results/`: every query result as CSV, the source of every number in the README, deck and dashboard
-- `marts/`: the pre-aggregated tables that feed the Tableau dashboard (they reconcile exactly to the 2,260,668 cleaned loans)
+- `notebooks/`: the analysis notebook with all query outputs saved
+- `tableau_data/`: the pre-aggregated tables exported for the Tableau dashboard (they reconcile exactly to the 2,260,668 cleaned loans)

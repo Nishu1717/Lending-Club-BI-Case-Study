@@ -3,7 +3,7 @@
 Business question: *"Defaults rose in recent vintages. Which segments are driving it,
 and what three changes to lending criteria would you recommend?"*
 
-Every number below comes from a CSV in `results/` (file named in brackets).
+Every number below comes from a query in `notebooks/Lending_Club_BI_Analysis.ipynb` (query name in brackets, e.g. [q05] = `q05_decomposition_by_grade`).
 "Bad" = Charged Off or Default. Data snapshot: March 2019.
 
 ## 1. Defaults really did rise, measured at the same loan age
