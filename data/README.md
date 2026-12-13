@@ -18,5 +18,5 @@ At 1.6 GB it is not stored in this repository, but it is required to rebuild the
 3. Open `notebooks/Lending_Club_BI_Analysis.ipynb` and run all cells.
 
 ## What's committed instead
-- `notebooks/`: the analysis notebook with all query outputs saved
+- `sql/` + `notebooks/`: the SQL and the notebook that runs it, with all query outputs saved
 - `tableau_data/`: the pre-aggregated tables exported for the Tableau dashboard (they reconcile exactly to the 2,260,668 cleaned loans)

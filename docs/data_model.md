@@ -4,7 +4,7 @@ Source: Kaggle "Lending Club" (wordsforthewise), file `accepted_2007_to_2018Q4.c
 (2,260,701 rows x 151 columns). 33 blank summary rows are dropped, leaving
 **2,260,668 loans** issued Jun-2007 to Dec-2018 ($34.0B funded). 48 of the 151 columns are used.
 
-Built in DuckDB in Phases 1–2 of `notebooks/Lending_Club_BI_Analysis.ipynb`.
+Built in DuckDB by `sql/01_load_and_profile.sql` and `sql/02_clean_and_model.sql` (run from the notebook).
 
 ```mermaid
 erDiagram

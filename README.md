@@ -3,7 +3,7 @@
 **Author**: Nisarg Patel  
 **Date**: 26th November 2026
 
-🔗 **[Live dashboard on Tableau Public](https://public.tableau.com/app/profile/nisarg.patel5494/viz/LendingClubPortfolioPerformance/1_PortfolioOverview)** · 📑 **[Recommendation deck (PDF)](deck/Lending_Club_Recommendation_Deck.pdf)** · 📓 **[Analysis notebook](notebooks/Lending_Club_BI_Analysis.ipynb)**
+🔗 **[Live dashboard on Tableau Public](https://public.tableau.com/app/profile/nisarg.patel5494/viz/LendingClubPortfolioPerformance/1_PortfolioOverview)** · 📑 **[Recommendation deck (PDF)](deck/Lending_Club_Recommendation_Deck.pdf)** · 📓 **[Analysis notebook](notebooks/Lending_Club_BI_Analysis.ipynb)** · 🗂️ **[SQL](sql/)**
 
 ## 📌 Executive Summary
 An end-to-end BI case study on **2.26 million Lending Club loans ($34.0B funded, 2007–2018)**. I modelled the data in **DuckDB**, answered the business questions in **SQL** (CTEs, window functions, joins, UNPIVOT), built a five-page **Tableau Public** dashboard, and wrote a five-slide recommendation deck.
@@ -71,14 +71,15 @@ Portfolio context: **$5.50B** interest received, **$2.68B** net credit losses, *
 
 ## 🛠️ Tech Stack
 - **SQL (DuckDB)**: data model and every analysis query (CTEs, window functions, joins, UNPIVOT, FILTER clauses).
-- **Python / Jupyter**: runs the SQL through DuckDB, Pandas for results, Matplotlib for the charts.
+- **Python / Jupyter**: the notebook runs the `.sql` files through DuckDB; Pandas for results, Matplotlib for the charts.
 - **Tableau Public**: five-page interactive dashboard built on the `tableau_data/` exports.
 
 ## 📂 Repository Structure
 ```
 Lending-Club-BI-Case-Study/
 ├── data/               # Dataset instructions (raw file not committed, 1.6 GB)
-├── notebooks/          # Lending_Club_BI_Analysis.ipynb (all SQL + outputs)
+├── sql/                # 7 SQL files, one per phase (62 named queries)
+├── notebooks/          # Lending_Club_BI_Analysis.ipynb (runs the SQL, shows every result)
 ├── tableau_data/       # Tables exported for the Tableau dashboard
 ├── deck/               # 5-slide recommendation deck (PDF)
 ├── visualizations/     # README charts
@@ -87,7 +88,9 @@ Lending-Club-BI-Case-Study/
 └── README.md
 ```
 
-### Notebook phases
+### Notebook phases & SQL files
+Each phase has its own file in [`sql/`](sql/); the notebook runs its queries by name and shows the results.
+
 | Phase | What it covers |
 |---|---|
 | 1. Loading & profiling | Raw file into DuckDB; statuses, date range, nulls, charge-off timing |
